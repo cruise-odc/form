@@ -1,0 +1,20 @@
+body {
+   
+    border: 2px solid white;
+}
+
+.container {
+    width: 500px;
+    height: fit-content;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    padding-left: 70px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin: auto;
+    margin-top: 40px;
+}
+html {
+    background-color: blue;
+}
